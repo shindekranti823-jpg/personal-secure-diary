@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Secret Diary</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box" id="lockScreen">
+  <h1>🔒 My Diary</h1>
+  <p id="lockText">Password tak</p>
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="unlock()">Open Diary</button>
+  <p id="error"></p>
+</div>
+
+<div class="box diary-box" id="diaryScreen" style="display:none">
+  <div class="top">
+    <h2>📔 Mazhi Diary</h2>
+    <div>
+      <button class="lock-btn" onclick="openChangeBox()">🔑 Password Badal</button>
+      <button class="lock-btn" onclick="lock()">🔒 Lock</button>
+    </div>
+  </div>
+
+  <div id="changeBox" style="display:none">
+    <h3>Password Badal</h3>
+    <input type="password" id="oldPass" placeholder="Juna Password tak">
+    <input type="password" id="newPass" placeholder="Navin Password tak">
+    <button onclick="saveNewPassword()">Save Navin Password</button>
+    <button onclick="closeChangeBox()" style="background:gray">Cancel</button>
+    <p id="passMsg"></p>
+  </div>
+
+  <input type="date" id="date">
+  <textarea id="diaryText" placeholder="Aaj kay zala? Ithe lih..."></textarea>
+  <input type="file" id="photoInput" accept="image/*">
+  <img id="preview" style="width:100%;border-radius:10px;display:none;margin-top:10px;">
+  <button onclick="saveDiary()" style="margin-top:10px">💾 Save</button>
+  <p id="savedMsg"></p>
+
+  <div class="list">
+    <h3>Juny Entrya</h3>
+    <div id="entryList"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
