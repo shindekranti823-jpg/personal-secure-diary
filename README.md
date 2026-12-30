@@ -28,7 +28,7 @@ A simple and private diary web app where you can write your daily thoughts secur
 ## 📌 Note
 This diary works only in your browser. Your data is not uploaded to any server, so it stays private on your device.
 
-LIVE DEMO LINK:
+LIVE DEMO LINK: https://shindekranti823-jpg.github.io/personal-secure-diary/
 
 ## 👨‍💻 Made By
-Made with ❤️ by Kranti
+Made with by Kranti
